@@ -70,7 +70,7 @@ prep_build() {
     mkdir -p ~/build-output
     echo ""
 
-    # Make picks here only if the target repo uses its original remote    
+   # Make picks here only if the target repo uses its original remote    
    # repopick 321337 -r -f # Deprioritize important developer notifications
    # repopick 321338 -r -f # Allow disabling important developer notifications
    # repopick 321339 -r -f # Allow disabling USB notifications

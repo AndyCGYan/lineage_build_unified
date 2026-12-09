@@ -70,10 +70,7 @@ prep_build() {
     mkdir -p ~/build-output
     echo ""
 
-    repopick 321337 -r -f # Deprioritize important developer notifications
-    repopick 321338 -r -f # Allow disabling important developer notifications
-    repopick 321339 -r -f # Allow disabling USB notifications
-    repopick 368923 -r -f # Launcher3: Show clear all button in recents overview
+    # Make picks here only if the target repo uses its original remote
 }
 
 apply_patches() {
@@ -105,7 +102,6 @@ build_device() {
 build_treble() {
     case "${1}" in
         ("64VN") TARGET=gsi_arm64_vN;;
-        ("64VS") TARGET=gsi_arm64_vS;;
         ("64GN") TARGET=gsi_arm64_gN;;
         (*) echo "Invalid target - exiting"; exit 1;;
     esac
